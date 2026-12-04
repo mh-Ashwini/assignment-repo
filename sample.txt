@@ -1,5 +1,4 @@
 1. Basic Git commands
-Command	Purpose
 git init	Initialize a Git repository
 git clone URL	Clone a remote repository
 git status	Check repository status
@@ -7,7 +6,6 @@ git help	Show Git help
 git config --list	Show Git configuration
 
 2. Staging and committing
-Command	Purpose
 git add filename	Stage a specific file
 git add .	Stage new, modified and deleted files
 git add -u	Stage modified and deleted tracked files
@@ -20,7 +18,6 @@ git commit --amend	Modify the latest commit
 git commit --amend --no-edit	Amend without changing the message
 
 3. Git log and history
-Command	Purpose
 git log	Show commit history
 git log --oneline	Compact commit history
 git log -p	Show commits with file-content changes
@@ -30,8 +27,7 @@ git log main..feature	Show commits in feature but not main
 git show HEAD	Show latest commit details
 git shortlog -sn	Show commit counts per author
 
-4. Branch commands
-Command	Purpose
+4. Branch command
 git branch	List local branches
 git branch -a	List local and remote branches
 git branch -r	List remote-tracking branches
@@ -45,7 +41,6 @@ git branch -u origin/main main	Set upstream branch
 git merge feature	Merge feature into current branch
 
 5. Remote repository commands
-Command	Purpose
 git remote -v	Show remote URLs
 git remote add origin URL	Add remote repository
 git fetch origin	Download remote updates without merging
@@ -57,7 +52,6 @@ git push origin --delete feature	Delete remote branch
 git push --force-with-lease	Safely force-push with a remote-update check
 
 6. Undo and recovery commands
-Command	Purpose
 git restore file	Discard unstaged changes in a file
 git reset file	Unstage a file
 git reset --soft HEAD~1	Undo latest commit, keep changes staged

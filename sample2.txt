@@ -1,0 +1,42 @@
+Git Branching Strategies – Short Notes
+A branching strategy defines how developers create, manage and merge branches while working on a project.
+1. Feature Branching Strategy
+- Each new feature gets a separate branch.
+- Developers work independently.
+- After completion, create a Pull Request (PR).
+- Merge the feature branch into main or develop.
+Example:
+main
+ ├── feature/login
+ ├── feature/payment
+ └── feature/signup
+2. Git Flow Strategy
+Uses different branches for different purposes.
+Branch	Purpose
+main	Production-ready code
+develop	Ongoing development
+feature/*	New features
+release/*	Prepare a release
+hotfix/*	Urgent production fixes
+3. GitHub Flow Strategy
+A simple strategy commonly used for continuous deployment.
+- main is the primary branch.
+- Create a separate branch for every feature or bug fix.
+- Push changes to GitHub.
+- Create a PR.
+- Review and merge into main.
+4. GitLab Flow Strategy
+- Uses feature branches along with environment or release branches.
+- Code moves through environments such as development, staging and production.
+- Helps manage deployment workflows.
+Quick comparison
+Strategy	Main purpose
+Feature Branching	Independent feature development
+Git Flow	Structured development and releases
+GitHub Flow	Simple PR-based development
+GitLab Flow	Development with deployment environments
+Important:
+- Git Flow → Multiple branch types and structured releases.
+- GitHub Flow → Simple workflow with PRs.
+- Feature Branching → Separate branch for each feature.
+- GitLab Flow → Connects development with deployment environments.
