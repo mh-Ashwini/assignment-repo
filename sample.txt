@@ -1,0 +1,124 @@
+1. Basic Git commands
+Command	Purpose
+git init	Initialize a Git repository
+git clone URL	Clone a remote repository
+git status	Check repository status
+git help	Show Git help
+git config --list	Show Git configuration
+
+2. Staging and committing
+Command	Purpose
+git add filename	Stage a specific file
+git add .	Stage new, modified and deleted files
+git add -u	Stage modified and deleted tracked files
+git add -p	Stage selected changes interactively
+git restore --staged file	Unstage a file
+git diff	Show unstaged changes
+git diff --staged	Show staged changes
+git commit -m "message"	Create a commit
+git commit --amend	Modify the latest commit
+git commit --amend --no-edit	Amend without changing the message
+
+3. Git log and history
+Command	Purpose
+git log	Show commit history
+git log --oneline	Compact commit history
+git log -p	Show commits with file-content changes
+git log --stat	Show file change statistics
+git log --graph --oneline --all	Visualize branch history
+git log main..feature	Show commits in feature but not main
+git show HEAD	Show latest commit details
+git shortlog -sn	Show commit counts per author
+
+4. Branch commands
+Command	Purpose
+git branch	List local branches
+git branch -a	List local and remote branches
+git branch -r	List remote-tracking branches
+git branch -v	Show branches with latest commit
+git branch feature	Create a branch
+git switch feature	Switch branches
+git switch -c feature	Create and switch to a branch
+git branch -d feature	Delete local branch
+git branch -D feature	Force-delete local branch
+git branch -u origin/main main	Set upstream branch
+git merge feature	Merge feature into current branch
+
+5. Remote repository commands
+Command	Purpose
+git remote -v	Show remote URLs
+git remote add origin URL	Add remote repository
+git fetch origin	Download remote updates without merging
+git pull	Fetch and integrate remote changes
+git pull --rebase	Pull using rebase
+git push origin main	Push main to remote
+git push -u origin feature	Push and set upstream
+git push origin --delete feature	Delete remote branch
+git push --force-with-lease	Safely force-push with a remote-update check
+
+6. Undo and recovery commands
+Command	Purpose
+git restore file	Discard unstaged changes in a file
+git reset file	Unstage a file
+git reset --soft HEAD~1	Undo latest commit, keep changes staged
+git reset --mixed HEAD~1	Undo latest commit, keep changes unstaged
+git reset --hard HEAD~1	Remove latest commit and its changes
+git revert HEAD	Create a new commit that reverses the latest commit
+git reflog	View previous HEAD positions
+git stash	Temporarily save changes
+git stash -u	Stash tracked and untracked files
+git stash list	List stashes
+git stash pop	Apply and remove latest stash
+git stash apply	Apply stash without removing it
+
+7. Comparing changes
+Command	Purpose
+git diff HEAD	Compare working tree with latest commit
+git diff HEAD~1	Compare current working tree with previous commit
+git diff HEAD~1 HEAD	Compare previous and latest commits
+git diff main feature	Compare two branches
+git diff --name-only	Show changed filenames only
+git diff --stat	Show change statistics
+
+8. Important concepts to remember
+Git workflow
+Working Directory
+
+Modify files
+
+git add
+
+Staging Area
+
+Prepare changes
+
+git commit
+
+Local Repository
+
+Saved commits
+
+git push
+
+Remote Repository (GitHub)
+
+Shared commits
+
+
+9. Commands you should practise first
+If you're learning Git, focus on these 15 commands first:
+1. git status
+2. git add .
+3. git commit -m
+4. git diff
+5. git diff --staged
+6. git log --oneline
+7. git branch
+8. git switch -c
+9. git merge
+10. git fetch
+11. git pull
+12. git push
+13. git stash
+14. git revert
+15. git reflog
